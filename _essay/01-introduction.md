@@ -1,6 +1,6 @@
 ---
 title: Connected Threads: An Unessay on Embroidery Samplers and the Material Digital
-order: 1
+order: 7
 
 ---
 
